@@ -83,7 +83,6 @@ Visit <https://indiafightscorona.giveindia.org> and make a small donation to hel
 -   [GitHub Stats Card](#github-stats-card)
 -   [GitHub Extra Pins](#github-extra-pins)
 -   [Top Languages Card](#top-languages-card)
--   [Wakatime Week Stats](#wakatime-week-stats)
 -   [Themes](#themes)
     -   [Responsive Card Theme](#responsive-card-theme)
 -   [Customization](#customization)
@@ -91,7 +90,6 @@ Visit <https://indiafightscorona.giveindia.org> and make a small donation to hel
     -   [Stats Card Exclusive Options](#stats-card-exclusive-options)
     -   [Repo Card Exclusive Options](#repo-card-exclusive-options)
     -   [Language Card Exclusive Options](#language-card-exclusive-options)
-    -   [Wakatime Card Exclusive Option](#wakatime-card-exclusive-options)
 -   [Deploy Yourself](#deploy-on-your-own)
     -   [On Vercel](#on-vercel)
     -   [On other platforms](#on-other-platforms)
@@ -318,19 +316,6 @@ You can provide multiple comma-separated values in the bg_color option to render
 > (i.e: `c++` should become `c%2B%2B`, `jupyter notebook` should become `jupyter%20notebook`, etc.) You can use
 > [urlencoder.org](https://www.urlencoder.org/) to help you do this automatically.
 
-#### Wakatime Card Exclusive Options
-
--   `hide` - Hide the languages specified from the card _(Comma-separated values)_. Default: `[] (blank array)`.
--   `hide_title` - _(boolean)_. Default `false`.
--   `line_height` - Sets the line height between text _(number)_. Default `25`.
--   `hide_progress` - Hides the progress bar and percentage _(boolean)_. Default `false`.
--   `custom_title` - Sets a custom title for the card _(string)_. Default `Wakatime Stats`.
--   `layout` - Switch between two available layouts `default` & `compact`.  Default `default`.
--   `langs_count` - Limit the number of languages on the card, defaults to all reported languages _(number)_.
--   `api_domain` - Set a custom API domain for the card, e.g. to use services like [Hakatime](https://github.com/mujx/hakatime) or [Wakapi](https://github.com/muety/wakapi) _(string)_. Default `Waka API`.
--   `range` – Request a range different from your WakaTime default, e.g. `last_7_days`. See [WakaTime API docs](https://wakatime.com/developers#stats) for a list of available options. _(YYYY-MM, last_7_days, last_30_days, last_6_months, last_year, or all_time)_. Default `all_time`.
-
-* * *
 
 # GitHub Extra Pins
 
@@ -467,27 +452,6 @@ You can use the `&hide_progress=true` option to hide the percentages and the pro
 
 [![Top Langs](https://mygitstats.vercel.app/api/top-langs/?username=andigwandi&hide_progress=true)](https://github.com/andigwandi/github-readme-stats)
 
-# Wakatime Week Stats
-
-Change the `?username=` value to your [Wakatime](https://wakatime.com) username.
-
-```md
-[![Harlok's wakatime stats](https://mygitstats.vercel.app/api/wakatime?username=Harlok)](https://github.com/andigwandi/github-readme-stats)
-```
-
-> **Note**:
-> Please be aware that we currently only show data from Wakatime profiles that are public.
-
-### Demo
-
-[![Harlok's wakatime stats](https://mygitstats.vercel.app/api/wakatime?username=Harlok)](https://github.com/andigwandi/github-readme-stats)
-
-[![Harlok's wakatime stats](https://mygitstats.vercel.app/api/wakatime?username=Harlok&hide_progress=true)](https://github.com/andigwandi/github-readme-stats)
-
--   Compact layout
-
-[![Harlok's wakatime stats](https://mygitstats.vercel.app/api/wakatime?username=Harlok&layout=compact)](https://github.com/andigwandi/github-readme-stats)
-
 * * *
 
 ### All Demos
@@ -541,10 +505,6 @@ Choose from any of the [default themes](#themes)
 -   Top languages
 
 [![Top Langs](https://mygitstats.vercel.app/api/top-langs/?username=andigwandi)](https://github.com/andigwandi/github-readme-stats)
-
--   WakaTime card
-
-[![Harlok's wakatime stats](https://mygitstats.vercel.app/api/wakatime?username=Harlok)](https://github.com/andigwandi/github-readme-stats)
 
 * * *
 
@@ -630,7 +590,7 @@ However, if you are using this project and are happy with it or just want to enc
 
 -   Giving proper credit when you use github-readme-stats on your readme, linking back to it :D
 -   Starring and sharing the project :rocket:
--   [![paypal.me/andigwandi](https://ionicabizau.github.io/badges/paypal.svg)](https://www.paypal.me/andigwandi) - You can make one-time donations via PayPal. I'll probably buy a ~~coffee~~ tea. :tea:
+-   [![paypal.me/s4sanjeevk](https://ionicabizau.github.io/badges/paypal.svg)](https://www.paypal.me/s4sanjeevk) - You can make one-time donations via PayPal. I'll probably buy a ~~coffee~~ tea. :tea:
 
 Thanks! :heart:
 

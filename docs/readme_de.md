@@ -76,7 +76,7 @@ Kopiere folgendes in deine Readme um die Statistiken zu benutzen.
 Passe den Wert des URL-Parameters `?username=` so an, dass dort dein GitHub-Nutzername steht.
 
 ```md
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=andigwandi)](https://github.com/andigwandi/github-readme-stats)
+[![Sanjeev's GitHub stats](https://mygitstats.vercel.app/api?username=andigwandi)](https://github.com/andigwandi/github-readme-stats)
 ```
 
 _Hinweis: Die Berechnung des Ranges basiert auf den jeweiligen Benutzerstatistiken, siehe [src/calculateRank.js](../src/calculateRank.js)_
@@ -88,7 +88,7 @@ Um eine spezifische Statistik auszublenden, kann dem Query-Parameter `?hide=` ei
 > Optionen: `&hide=stars,commits,prs,issues,contribs`
 
 ```md
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=andigwandi&hide=["contribs","prs"])
+![Sanjeev's GitHub stats](https://mygitstats.vercel.app/api?username=andigwandi&hide=["contribs","prs"])
 ```
 
 ### Symbole anzeigen
@@ -96,7 +96,7 @@ Um eine spezifische Statistik auszublenden, kann dem Query-Parameter `?hide=` ei
 Um Symbole anzuzeigen kann der URL-Parameter `show_icons=true` wie folgt verwendet werden:
 
 ```md
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=andigwandi&show_icons=true)
+![Sanjeev's GitHub stats](https://mygitstats.vercel.app/api?username=andigwandi&show_icons=true)
 ```
 
 ### Erscheinungsbild/Themes
@@ -106,7 +106,7 @@ Mithilfe der eingebauten Themes kann das Aussehen der Karten verändern werden, 
 Benutze den `?theme=THEME_NAME`-Parameter wie folgt :-
 
 ```md
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=andigwandi&show_icons=true&theme=radical)
+![Sanjeev's GitHub stats](https://mygitstats.vercel.app/api?username=andigwandi&show_icons=true&theme=radical)
 ```
 
 #### Alle eingebauten Themes :-
@@ -196,16 +196,16 @@ Den Wert des URL-Parameters `?repo=` musst du so anpassen, dass dort der Namen d
 Endpunkt: `api/pin?username=andigwandi&repo=github-readme-stats`
 
 ```md
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=andigwandi&repo=github-readme-stats)](https://github.com/andigwandi/github-readme-stats)
+[![Readme Card](https://mygitstats.vercel.app/api/pin/?username=andigwandi&repo=github-readme-stats)](https://github.com/andigwandi/github-readme-stats)
 ```
 
 ### Beispiele
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=andigwandi&repo=github-readme-stats)](https://github.com/andigwandi/github-readme-stats)
+[![Readme Card](https://mygitstats.vercel.app/api/pin/?username=andigwandi&repo=github-readme-stats)](https://github.com/andigwandi/github-readme-stats)
 
 Benutze die [show_owner](#anpassungenpersonalisierung) Variable, um den Nutzernamen des Repository-Eigentümers anzuzeigen.
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=andigwandi&repo=github-readme-stats&show_owner=true)](https://github.com/andigwandi/github-readme-stats)
+[![Readme Card](https://mygitstats.vercel.app/api/pin/?username=andigwandi&repo=github-readme-stats&show_owner=true)](https://github.com/andigwandi/github-readme-stats)
 
 # Top Programmiersprachen-Karte
 
@@ -221,7 +221,7 @@ Passe den Wert des URL-Parameters `?username=` so an, dass dort dein GitHub-Nutz
 Endpunkt: `api/top-langs?username=andigwandi`
 
 ```md
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=andigwandi)](https://github.com/andigwandi/github-readme-stats)
+[![Top Langs](https://mygitstats.vercel.app/api/top-langs/?username=andigwandi)](https://github.com/andigwandi/github-readme-stats)
 ```
 
 ### Verbirg einzelne Sprachen
@@ -229,7 +229,7 @@ Endpunkt: `api/top-langs?username=andigwandi`
 Du kannst den `?hide=language1,language2` URL-Parameter benutzen, um einzelne Sprachen auszublenden.
 
 ```md
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=andigwandi&hide=javascript,html)](https://github.com/andigwandi/github-readme-stats)
+[![Top Langs](https://mygitstats.vercel.app/api/top-langs/?username=andigwandi&hide=javascript,html)](https://github.com/andigwandi/github-readme-stats)
 ```
 
 ### Kompaktes Sprachen-Karte Layout
@@ -237,34 +237,34 @@ Du kannst den `?hide=language1,language2` URL-Parameter benutzen, um einzelne Sp
 Du kannst die `&layout=compact` Option nutzen, um das Kartendesign zu ändern.
 
 ```md
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=andigwandi&layout=compact)](https://github.com/andigwandi/github-readme-stats)
+[![Top Langs](https://mygitstats.vercel.app/api/top-langs/?username=andigwandi&layout=compact)](https://github.com/andigwandi/github-readme-stats)
 ```
 
 ### Beispiel
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=andigwandi)](https://github.com/andigwandi/github-readme-stats)
+[![Top Langs](https://mygitstats.vercel.app/api/top-langs/?username=andigwandi)](https://github.com/andigwandi/github-readme-stats)
 
 - Kompaktes Layout
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=andigwandi&layout=compact)](https://github.com/andigwandi/github-readme-stats)
+[![Top Langs](https://mygitstats.vercel.app/api/top-langs/?username=andigwandi&layout=compact)](https://github.com/andigwandi/github-readme-stats)
 
 # Wakatime Wochen-Statistik
 
 Ändere `?username=` in den eigenen [Wakatime](https://wakatime.com)-Benutzernamen.
 
 ```md
-[![Harlok's wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?username=Harlok)](https://github.com/andigwandi/github-readme-stats)
+[![Harlok's wakatime stats](https://mygitstats.vercel.app/api/wakatime?username=Harlok)](https://github.com/andigwandi/github-readme-stats)
 ```
 
 ### Beispiel
 
-[![Harlok's wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?username=Harlok)](https://github.com/andigwandi/github-readme-stats)
+[![Harlok's wakatime stats](https://mygitstats.vercel.app/api/wakatime?username=Harlok)](https://github.com/andigwandi/github-readme-stats)
 
-[![Harlok's wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?username=Harlok&hide_progress=true)](https://github.com/andigwandi/github-readme-stats)
+[![Harlok's wakatime stats](https://mygitstats.vercel.app/api/wakatime?username=Harlok&hide_progress=true)](https://github.com/andigwandi/github-readme-stats)
 
 - Kompaktes Layout
 
-[![Harlok's wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?username=Harlok&layout=compact)](https://github.com/andigwandi/github-readme-stats)
+[![Harlok's wakatime stats](https://mygitstats.vercel.app/api/wakatime?username=Harlok&layout=compact)](https://github.com/andigwandi/github-readme-stats)
 
 ---
 
@@ -272,41 +272,41 @@ Du kannst die `&layout=compact` Option nutzen, um das Kartendesign zu ändern.
 
 - Default
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=andigwandi)
+![Sanjeev's GitHub stats](https://mygitstats.vercel.app/api?username=andigwandi)
 
 - Ausblenden bestimmter Statistiken
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=andigwandi&hide=["contribs","issues"])
+![Sanjeev's GitHub stats](https://mygitstats.vercel.app/api?username=andigwandi&hide=["contribs","issues"])
 
 - Symbole anzeigen
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=andigwandi&hide=["issues"]&show_icons=true)
+![Sanjeev's GitHub stats](https://mygitstats.vercel.app/api?username=andigwandi&hide=["issues"]&show_icons=true)
 
 - Alle Beiträge anzeigen
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=andigwandi&include_all_commits=true)
+![Sanjeev's GitHub stats](https://mygitstats.vercel.app/api?username=andigwandi&include_all_commits=true)
 
 - Erscheinungsbild/Themes
 
 Wähle Eines von den [Standard-Themes](#themes)
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=andigwandi&show_icons=true&theme=radical)
+![Sanjeev's GitHub stats](https://mygitstats.vercel.app/api?username=andigwandi&show_icons=true&theme=radical)
 
 - Farbverlauf
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=andigwandi&bg_color=30,e96443,904e95&title_color=fff&text_color=fff)
+![Sanjeev's GitHub stats](https://mygitstats.vercel.app/api?username=andigwandi&bg_color=30,e96443,904e95&title_color=fff&text_color=fff)
 
 - Statistiken-Karte anpassen
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api/?username=andigwandi&show_icons=true&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515)
+![Sanjeev's GitHub stats](https://mygitstats.vercel.app/api/?username=andigwandi&show_icons=true&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515)
 
 - Repo-Karte(Extra-Pin) anpassen
 
-![Customized Card](https://github-readme-stats.vercel.app/api/pin?username=andigwandi&repo=github-readme-stats&title_color=fff&icon_color=f9f9f9&text_color=9f9f9f&bg_color=151515)
+![Customized Card](https://mygitstats.vercel.app/api/pin?username=andigwandi&repo=github-readme-stats&title_color=fff&icon_color=f9f9f9&text_color=9f9f9f&bg_color=151515)
 
 - Top Programmiersprachen
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=andigwandi)](https://github.com/andigwandi/github-readme-stats)
+[![Top Langs](https://mygitstats.vercel.app/api/top-langs/?username=andigwandi)](https://github.com/andigwandi/github-readme-stats)
 
 ---
 
@@ -316,10 +316,10 @@ Wähle Eines von den [Standard-Themes](#themes)
 
 ```html
 <a href="https://github.com/andigwandi/github-readme-stats">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=andigwandi&repo=github-readme-stats" />
+  <img align="center" src="https://mygitstats.vercel.app/api/pin/?username=andigwandi&repo=github-readme-stats" />
 </a>
 <a href="https://github.com/andigwandi/convoychat">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=andigwandi&repo=convoychat" />
+  <img align="center" src="https://mygitstats.vercel.app/api/pin/?username=andigwandi&repo=convoychat" />
 </a>
 ```
 
@@ -327,7 +327,7 @@ Wähle Eines von den [Standard-Themes](#themes)
 
 #### [Schritt für Schritt YouTube Tutorial by @codeSTACKr](https://youtu.be/n6d4KHSKqGk?t=107)
 
-Da die GitHub API nur 5 Tsd. Aufrufe pro Stunde zulässt, kann es passieren, dass meine `https://github-readme-stats.vercel.app/api` dieses Limit erreicht.
+Da die GitHub API nur 5 Tsd. Aufrufe pro Stunde zulässt, kann es passieren, dass meine `https://mygitstats.vercel.app/api` dieses Limit erreicht.
 Wenn du es auf deinem eigenen Vercel-Server hostest, brauchst du dich darum nicht zu kümmern. Klicke auf den Deploy-Knopf um loszulegen!
 
 Hinweis: Seit [#58](https://github.com/andigwandi/github-readme-stats/pull/58) sollte es möglich sein, mehr als 5 Tsd Aufrufe pro Stunde ohne Downtimes zu verkraften :D

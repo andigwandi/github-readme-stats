@@ -75,7 +75,7 @@
 更改 `?username=` 的值为你的 GitHub 用户名。
 
 ```md
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=andigwandi)](https://github.com/andigwandi/github-readme-stats)
+[![Sanjeev's GitHub stats](https://mygitstats.vercel.app/api?username=andigwandi)](https://github.com/andigwandi/github-readme-stats)
 ```
 
 _注: 等级基于用户的统计信息计算得出，详见 [src/calculateRank.js](../src/calculateRank.js)_
@@ -87,7 +87,7 @@ _注: 等级基于用户的统计信息计算得出，详见 [src/calculateRank.
 > 选项：`&hide=stars,commits,prs,issues,contribs`
 
 ```md
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=andigwandi&hide=contribs,prs)
+![Sanjeev's GitHub stats](https://mygitstats.vercel.app/api?username=andigwandi&hide=contribs,prs)
 ```
 
 ### 将私人项目贡献添加到总提交计数中
@@ -99,7 +99,7 @@ _注：如果你是自己部署本项目，私人贡献将会默认被计数，�
 > 选项: `&count_private=true`
 
 ```md
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=andigwandi&count_private=true)
+![Sanjeev's GitHub stats](https://mygitstats.vercel.app/api?username=andigwandi&count_private=true)
 ```
 
 ### 显示图标
@@ -107,7 +107,7 @@ _注：如果你是自己部署本项目，私人贡献将会默认被计数，�
 如果想要显示图标，你可以调用 `show_icons=true` 参数，像这样：
 
 ```md
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=andigwandi&show_icons=true)
+![Sanjeev's GitHub stats](https://mygitstats.vercel.app/api?username=andigwandi&show_icons=true)
 ```
 
 ### 主题
@@ -117,7 +117,7 @@ _注：如果你是自己部署本项目，私人贡献将会默认被计数，�
 通过调用 `?theme=THEME_NAME` 参数，像这样：
 
 ```md
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=andigwandi&show_icons=true&theme=radical)
+![Sanjeev's GitHub stats](https://mygitstats.vercel.app/api?username=andigwandi&show_icons=true&theme=radical)
 ```
 
 #### 所有现有主题
@@ -193,16 +193,16 @@ GitHub 更多置顶 允许你在使用 GitHub readme profile 时，在个人资�
 端点: `api/pin?username=andigwandi&repo=github-readme-stats`
 
 ```md
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=andigwandi&repo=github-readme-stats)](https://github.com/andigwandi/github-readme-stats)
+[![Readme Card](https://mygitstats.vercel.app/api/pin/?username=andigwandi&repo=github-readme-stats)](https://github.com/andigwandi/github-readme-stats)
 ```
 
 ### Demo
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=andigwandi&repo=github-readme-stats)](https://github.com/andigwandi/github-readme-stats)
+[![Readme Card](https://mygitstats.vercel.app/api/pin/?username=andigwandi&repo=github-readme-stats)](https://github.com/andigwandi/github-readme-stats)
 
 使用 [show_owner](#自定义) 变量将 Repo 所有者的用户名包含在内。
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=andigwandi&repo=github-readme-stats&show_owner=true)](https://github.com/andigwandi/github-readme-stats)
+[![Readme Card](https://mygitstats.vercel.app/api/pin/?username=andigwandi&repo=github-readme-stats&show_owner=true)](https://github.com/andigwandi/github-readme-stats)
 
 # 热门语言卡片
 
@@ -217,7 +217,7 @@ _注意：热门语言并不表示我的技能水平或类似的水平，它是�
 端点: `api/top-langs?username=andigwandi`
 
 ```md
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=andigwandi)](https://github.com/andigwandi/github-readme-stats)
+[![Top Langs](https://mygitstats.vercel.app/api/top-langs/?username=andigwandi)](https://github.com/andigwandi/github-readme-stats)
 ```
 
 ### 隐藏指定语言
@@ -225,7 +225,7 @@ _注意：热门语言并不表示我的技能水平或类似的水平，它是�
 可以使用 `?hide=language1,language2` 参数来隐藏指定的语言。
 
 ```md
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=andigwandi&hide=javascript,html)](https://github.com/andigwandi/github-readme-stats)
+[![Top Langs](https://mygitstats.vercel.app/api/top-langs/?username=andigwandi&hide=javascript,html)](https://github.com/andigwandi/github-readme-stats)
 ```
 
 ### 紧凑的语言卡片布局
@@ -233,16 +233,16 @@ _注意：热门语言并不表示我的技能水平或类似的水平，它是�
 你可以使用 `&layout=compact` 参数来改变卡片的样式。
 
 ```md
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=andigwandi&layout=compact)](https://github.com/andigwandi/github-readme-stats)
+[![Top Langs](https://mygitstats.vercel.app/api/top-langs/?username=andigwandi&layout=compact)](https://github.com/andigwandi/github-readme-stats)
 ```
 
 ### Demo
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=andigwandi)](https://github.com/andigwandi/github-readme-stats)
+[![Top Langs](https://mygitstats.vercel.app/api/top-langs/?username=andigwandi)](https://github.com/andigwandi/github-readme-stats)
 
 - 紧凑布局
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=andigwandi&layout=compact)](https://github.com/andigwandi/github-readme-stats)
+[![Top Langs](https://mygitstats.vercel.app/api/top-langs/?username=andigwandi&layout=compact)](https://github.com/andigwandi/github-readme-stats)
 
 ---
 
@@ -250,41 +250,41 @@ _注意：热门语言并不表示我的技能水平或类似的水平，它是�
 
 - 默认
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=andigwandi)
+![Sanjeev's GitHub stats](https://mygitstats.vercel.app/api?username=andigwandi)
 
 - 隐藏指定统计
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=andigwandi&hide=contribs,issues)
+![Sanjeev's GitHub stats](https://mygitstats.vercel.app/api?username=andigwandi&hide=contribs,issues)
 
 - 显示图标
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=andigwandi&hide=issues&show_icons=true)
+![Sanjeev's GitHub stats](https://mygitstats.vercel.app/api?username=andigwandi&hide=issues&show_icons=true)
 
 - 包含全部提交
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=andigwandi&include_all_commits=true)
+![Sanjeev's GitHub stats](https://mygitstats.vercel.app/api?username=andigwandi&include_all_commits=true)
 
 - 主题
 
 从[默认主题](#主题)中进行选择
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=andigwandi&show_icons=true&theme=radical)
+![Sanjeev's GitHub stats](https://mygitstats.vercel.app/api?username=andigwandi&show_icons=true&theme=radical)
 
 - 渐变
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=andigwandi&bg_color=30,e96443,904e95&title_color=fff&text_color=fff)
+![Sanjeev's GitHub stats](https://mygitstats.vercel.app/api?username=andigwandi&bg_color=30,e96443,904e95&title_color=fff&text_color=fff)
 
 - 自定义统计卡片
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api/?username=andigwandi&show_icons=true&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515)
+![Sanjeev's GitHub stats](https://mygitstats.vercel.app/api/?username=andigwandi&show_icons=true&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515)
 
 - 自定义 repo 卡片
 
-![Customized Card](https://github-readme-stats.vercel.app/api/pin?username=andigwandi&repo=github-readme-stats&title_color=fff&icon_color=f9f9f9&text_color=9f9f9f&bg_color=151515)
+![Customized Card](https://mygitstats.vercel.app/api/pin?username=andigwandi&repo=github-readme-stats&title_color=fff&icon_color=f9f9f9&text_color=9f9f9f&bg_color=151515)
 
 - 热门语言
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=andigwandi)](https://github.com/andigwandi/github-readme-stats)
+[![Top Langs](https://mygitstats.vercel.app/api/top-langs/?username=andigwandi)](https://github.com/andigwandi/github-readme-stats)
 
 ---
 
@@ -294,10 +294,10 @@ _注意：热门语言并不表示我的技能水平或类似的水平，它是�
 
 ```html
 <a href="https://github.com/andigwandi/github-readme-stats">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=andigwandi&repo=github-readme-stats" />
+  <img align="center" src="https://mygitstats.vercel.app/api/pin/?username=andigwandi&repo=github-readme-stats" />
 </a>
 <a href="https://github.com/andigwandi/convoychat">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=andigwandi&repo=convoychat" />
+  <img align="center" src="https://mygitstats.vercel.app/api/pin/?username=andigwandi&repo=convoychat" />
 </a>
 ```
 
@@ -305,7 +305,7 @@ _注意：热门语言并不表示我的技能水平或类似的水平，它是�
 
 #### [Check Out Step By Step Video Tutorial By @codeSTACKr](https://youtu.be/n6d4KHSKqGk?t=107)
 
-因为 GitHub 的 API 每个小时只允许 5 千次请求，我的 `https://github-readme-stats.vercel.app/api` 很有可能会触发限制。如果你将其托管在自己的 Vercel 服务器上，那么你就不必为此担心。点击 deploy 按钮来开始你的部署！
+因为 GitHub 的 API 每个小时只允许 5 千次请求，我的 `https://mygitstats.vercel.app/api` 很有可能会触发限制。如果你将其托管在自己的 Vercel 服务器上，那么你就不必为此担心。点击 deploy 按钮来开始你的部署！
 
 注意: 从 [#58](https://github.com/andigwandi/github-readme-stats/pull/58) 开始，我们应该能够处理超过 5 千次的请求，并且不会出现宕机问题 :D
 
